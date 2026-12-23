@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "youtube-mcp": {
+      "command": "<PATH_TO_PLUGIN>\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "youtube_mcp.server"],
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <!-- Connector lines (MCP / API nodes) -->
+  <g stroke="#8A9AB0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M168 88 L188 68 L206 68" />
+    <path d="M180 128 L208 128" />
+    <path d="M168 168 L188 188 L206 188" />
+  </g>
+  <!-- Connector node rings -->
+  <g stroke="#8A9AB0" stroke-width="8">
+    <circle cx="218" cy="68" r="11" />
+    <circle cx="220" cy="128" r="11" />
+    <circle cx="218" cy="188" r="11" />
+  </g>
+  <!-- Center play badge (YouTube crimson) -->
+  <rect x="26" y="72" width="156" height="112" rx="30" ry="30" fill="#FF0033" />
+  <!-- White play triangle -->
+  <path d="M90 100 L142 128 L90 156 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+</svg>

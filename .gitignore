@@ -1,0 +1,20 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Secrets & OAuth credentials (NEVER commit)
+client_secret*.json
+token*.json
+token.dpapi
+*.dpapi
+.env
+.env.*
+secrets/
+
+# Machine-specific MCP config (use mcp_config.example.json as template)
+mcp_config.json
