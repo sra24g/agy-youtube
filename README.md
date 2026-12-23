@@ -9,6 +9,14 @@ Minimal local STDIO MCP server covering only three YouTube modules over one Goog
 - **2. Channel Data**: `youtube_get_channel`, `youtube_list_videos`, `youtube_get_video`
 - **3. Channel Analytics**: `youtube_channel_analytics`, `youtube_video_analytics`, `youtube_audience_retention`, `youtube_get_ctr_report`
 
+## Built-in Skill
+
+- **`youtube-seo-writer`** (`skills/youtube-seo-writer/`): Analyzes a full video or transcript and writes human-voice YouTube titles (5 psychological triggers), 100–200 word honest descriptions, 3 hashtags, and <500-char validated tags (supports spoken Bengali + English terms), paired directly with the YouTube MCP tools.
+  - `SKILL.md`
+  - `references/title-and-hook-formulas.md`
+  - `references/description-and-chapters.md`
+  - `references/tags-and-metadata-rules.md`
+
 ## Google Cloud OAuth 2.0 Setup
 
 1. Open [Google Cloud Console](https://console.cloud.google.com/) and create/select a project.

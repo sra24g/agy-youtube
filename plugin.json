@@ -3,7 +3,7 @@
   "displayName": "YouTube MCP",
   "version": "1.0.0",
   "logo": "assets/logo.svg",
-  "description": "Minimal local STDIO YouTube MCP plugin with Windows DPAPI-encrypted OAuth 2.0 across three modules: Video Upload & SEO, Channel Data, and Channel Analytics (including Reporting API CTR).",
+  "description": "Minimal local STDIO YouTube MCP plugin with Windows DPAPI-encrypted OAuth 2.0, the built-in youtube-seo-writer skill, and three modules: Video Upload & SEO, Channel Data, and Channel Analytics (including Reporting API CTR).",
   "suggestedPrompts": [
     "Check my YouTube OAuth status and show my channel overview",
     "List my last 10 uploaded videos with views, likes, and processing status",
